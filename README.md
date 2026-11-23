@@ -115,6 +115,8 @@ Core CRUD operations and student search functionality are implemented.
 
 ## Developers
 
-BSIT Students
+Banwa, Jeyvezer 
+Bumilac, Armel
+Dimacaling, Alihakim
 
 University of the Cordilleras

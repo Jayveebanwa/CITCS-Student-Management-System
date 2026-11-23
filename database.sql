@@ -2,10 +2,6 @@
 -- Student Management System
 -- Database Structure
 
-CREATE DATABASE IF NOT EXISTS student_management;
-
-USE student_management;
-
 -- Students Table
 CREATE TABLE IF NOT EXISTS students (
     student_id INT AUTO_INCREMENT PRIMARY KEY,
