@@ -654,5 +654,7 @@ $error = $_GET['error'] ?? '';
 
 </div>
 
+<script src="assets/css/script.js"></script>
+
 </body>
 </html>

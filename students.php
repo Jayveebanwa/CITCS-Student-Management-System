@@ -378,5 +378,7 @@ $totalStudents = (int) $pdo
 
 </div>
 
+<script src="assets/css/script.js"></script>
+
 </body>
 </html>
